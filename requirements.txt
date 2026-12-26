@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+websockets>=13
+pillow>=10
+mss>=9
+qrcode>=7.4
